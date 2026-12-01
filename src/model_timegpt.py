@@ -19,7 +19,7 @@ def run_timegpt_baseline():
 
     print("Initializing NixtlaClient...")
     try:
-        nixtla_client = NixtlaClient(api_key="nixak-NQrAApCEVEF3Nk5y8D3oMaExh9MbdgG866fshU5UiaaJyzMfLMMQRHQJbtNybriMBYOxjaMKSt2AC4Sf")
+        nixtla_client = NixtlaClient(api_key=os.environ["NIXTLA_API_KEY"])
         if hasattr(nixtla_client, 'validate_api_key'):
             valid = nixtla_client.validate_api_key()
             if not valid:
