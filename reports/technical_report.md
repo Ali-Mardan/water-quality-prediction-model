@@ -26,17 +26,17 @@ To validate our feature engineering before modeling, we performed extensive spat
 #### 1. Geospatial Target Heatmap
 The spatial distribution of sampling stations confirms significant clustering in the industrial and mining heartlands of South Africa. As shown in the map below, the high values for Electrical Conductance and Alkalinity align closely with metropolitan and surface mining regions, providing initial validation for our land-use proxies.
 
-![Geospatial Target Map](eda_spatial_map.png)
+![Geospatial Target Map](../models/ML_project_submission/plots/eda_spatial_map.png)
 
 #### 2. Statistical Distribution (Log-Scaled)
 The natural distribution of the target variables is characterized by extreme positive skewness. Normalization and robust model selection were necessary to prevent the models from being dominated by extreme "pollution spikes."
 
-![Target Distributions](eda_target_distributions.png)
+![Target Distributions](../models/ML_project_submission/plots/eda_target_distributions.png)
 
 #### 3. Multivariate Correlation Cluster-Map
 The correlation matrix validates our scientific feature engineering. Notice the mathematically significant correlations between the optically invisible targets and our engineered proxies like `carbonate_index` and `topographic_slope`.
 
-![Correlation Heatmap](eda_correlation_heatmap.png)
+![Correlation Heatmap](../models/ML_project_submission/plots/eda_correlation_heatmap.png)
 
 ---
 
@@ -80,17 +80,17 @@ The robust, regularized pipeline achieved high generalization scores on the unse
 #### 1. Actual vs. Predicted (Holdout Set)
 The scatter plots demonstrate strong linear alignment across the test set, though some heteroscedasticity remains at the extreme top end of the DRP distribution.
 
-![Actual vs Predicted](eval_actual_vs_predicted.png)
+![Actual vs Predicted](../models/ML_project_submission/plots/eval_actual_vs_predicted.png)
 
 #### 2. Spatial Residual Mapping
 By mapping the absolute errors spatially, we confirm that our model's performance is consistent across different river catchments, proving the absence of regional bias.
 
-![Spatial Residuals](eval_spatial_residuals.png)
+![Spatial Residuals](../models/ML_project_submission/plots/eval_spatial_residuals.png)
 
 #### 3. Global Feature Importance (Gain)
 The feature importance plots scientifically validate our approach: Topographic Slope, Carbonate Index, and Mining Proxies rank as the primary drivers, confirming that our second-order proxies are capturing the intended biogeochemical signals.
 
-![Feature Importance](eval_feature_importance.png)
+![Feature Importance](../models/ML_project_submission/plots/eval_feature_importance.png)
 
 ---
 
